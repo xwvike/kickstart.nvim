@@ -1,0 +1,37 @@
+-- Keep upstream's nvim-treesitter `main` branch + vim.treesitter.start API,
+-- and preinstall the languages this fork previously used for highlighting.
+
+local parsers = {
+  'bash',
+  'c',
+  'diff',
+  'html',
+  'lua',
+  'luadoc',
+  'markdown',
+  'markdown_inline',
+  'query',
+  'vim',
+  'vimdoc',
+  'javascript',
+  'typescript',
+  'tsx',
+  'vue',
+  'css',
+  'scss',
+  'json',
+  'yaml',
+  'toml',
+  'go',
+  'gomod',
+  'gosum',
+  'rust',
+  'python',
+  'sql',
+  'dockerfile',
+  'regex',
+  'gitcommit',
+  'git_rebase',
+}
+
+require('nvim-treesitter').install(parsers)
