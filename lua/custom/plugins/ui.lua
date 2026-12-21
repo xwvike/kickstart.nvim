@@ -2,6 +2,10 @@
 
 vim.o.linebreak = true
 vim.o.laststatus = 3
+-- Hide the empty command-line row while idle so the global statusline sits flush
+-- with the bottom of the screen. The command line still appears for `:`, `/`,
+-- and messages.
+vim.o.cmdheight = 0
 
 -- Keep neo-tree sidebar colors after any colorscheme reload. github-theme also
 -- sets these groups, but custom plugin load order is unspecified.
